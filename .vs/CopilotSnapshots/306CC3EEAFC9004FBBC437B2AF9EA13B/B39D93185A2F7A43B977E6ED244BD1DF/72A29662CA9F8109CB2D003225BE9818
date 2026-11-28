@@ -1,0 +1,258 @@
+﻿namespace ChairCounter.Forms
+{
+    partial class CountChairsControl
+    {
+        /// <summary> 
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary> 
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Component Designer generated code
+
+        /// <summary> 
+        /// Required method for Designer support - do not modify 
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges5 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges6 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            label1 = new Label();
+            lblSubtitle = new Label();
+            pnlImageUpload = new Panel();
+            lblUpload = new Label();
+            picUploadedImage = new PictureBox();
+            pnlResults = new Panel();
+            lblResultTitle = new Label();
+            lblChairCount = new Label();
+            lblCountDescription = new Label();
+            btnChooseImage = new Guna.UI2.WinForms.Guna2Button();
+            btnDetectChairs = new Guna.UI2.WinForms.Guna2Button();
+            btnBack = new Guna.UI2.WinForms.Guna2Button();
+            pnlImageUpload.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picUploadedImage).BeginInit();
+            pnlResults.SuspendLayout();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 26.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(41, 32, 120);
+            label1.Location = new Point(56, 117);
+            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(314, 47);
+            label1.TabIndex = 0;
+            label1.Text = "Count Your Chairs";
+            // 
+            // lblSubtitle
+            // 
+            lblSubtitle.AutoSize = true;
+            lblSubtitle.Font = new Font("Segoe UI", 12F);
+            lblSubtitle.ForeColor = Color.FromArgb(119, 115, 181);
+            lblSubtitle.Location = new Point(56, 193);
+            lblSubtitle.Margin = new Padding(4, 0, 4, 0);
+            lblSubtitle.Name = "lblSubtitle";
+            lblSubtitle.Size = new Size(370, 21);
+            lblSubtitle.TabIndex = 1;
+            lblSubtitle.Text = "Upload an image and let AI count the chairs for you!";
+            // 
+            // pnlImageUpload
+            // 
+            pnlImageUpload.BackColor = Color.White;
+            pnlImageUpload.Controls.Add(btnDetectChairs);
+            pnlImageUpload.Controls.Add(btnChooseImage);
+            pnlImageUpload.Controls.Add(picUploadedImage);
+            pnlImageUpload.Controls.Add(lblUpload);
+            pnlImageUpload.Location = new Point(56, 243);
+            pnlImageUpload.Margin = new Padding(4, 4, 4, 4);
+            pnlImageUpload.Name = "pnlImageUpload";
+            pnlImageUpload.Size = new Size(650, 450);
+            pnlImageUpload.TabIndex = 2;
+            // 
+            // lblUpload
+            // 
+            lblUpload.AutoSize = true;
+            lblUpload.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblUpload.ForeColor = Color.FromArgb(41, 32, 120);
+            lblUpload.Location = new Point(18, 11);
+            lblUpload.Margin = new Padding(4, 0, 4, 0);
+            lblUpload.Name = "lblUpload";
+            lblUpload.Size = new Size(234, 32);
+            lblUpload.TabIndex = 0;
+            lblUpload.Text = "Upload Your Image";
+            // 
+            // picUploadedImage
+            // 
+            picUploadedImage.BackColor = Color.FromArgb(241, 238, 255);
+            picUploadedImage.Location = new Point(18, 57);
+            picUploadedImage.Margin = new Padding(4, 4, 4, 4);
+            picUploadedImage.Name = "picUploadedImage";
+            picUploadedImage.Size = new Size(610, 290);
+            picUploadedImage.SizeMode = PictureBoxSizeMode.Zoom;
+            picUploadedImage.TabIndex = 1;
+            picUploadedImage.TabStop = false;
+            // 
+            // pnlResults
+            // 
+            pnlResults.BackColor = Color.White;
+            pnlResults.Controls.Add(lblCountDescription);
+            pnlResults.Controls.Add(lblChairCount);
+            pnlResults.Controls.Add(lblResultTitle);
+            pnlResults.Location = new Point(753, 243);
+            pnlResults.Name = "pnlResults";
+            pnlResults.Size = new Size(380, 450);
+            pnlResults.TabIndex = 3;
+            // 
+            // lblResultTitle
+            // 
+            lblResultTitle.AutoSize = true;
+            lblResultTitle.ForeColor = Color.FromArgb(41, 32, 120);
+            lblResultTitle.Location = new Point(136, 22);
+            lblResultTitle.Name = "lblResultTitle";
+            lblResultTitle.Size = new Size(136, 21);
+            lblResultTitle.TabIndex = 3;
+            lblResultTitle.Text = "Detection Result";
+            lblResultTitle.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblChairCount
+            // 
+            lblChairCount.AutoSize = true;
+            lblChairCount.Font = new Font("Segoe UI", 65.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblChairCount.ForeColor = Color.FromArgb(104, 72, 245);
+            lblChairCount.Location = new Point(154, 110);
+            lblChairCount.Name = "lblChairCount";
+            lblChairCount.Size = new Size(99, 116);
+            lblChairCount.TabIndex = 4;
+            lblChairCount.Text = "0";
+            lblChairCount.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblCountDescription
+            // 
+            lblCountDescription.AutoSize = true;
+            lblCountDescription.Font = new Font("Segoe UI", 13F);
+            lblCountDescription.ForeColor = Color.FromArgb(119, 115, 181);
+            lblCountDescription.Location = new Point(111, 283);
+            lblCountDescription.Name = "lblCountDescription";
+            lblCountDescription.Size = new Size(178, 25);
+            lblCountDescription.TabIndex = 5;
+            lblCountDescription.Text = "Total Chairs Detected";
+            // 
+            // btnChooseImage
+            // 
+            btnChooseImage.BackColor = Color.Transparent;
+            btnChooseImage.BorderRadius = 15;
+            btnChooseImage.CustomizableEdges = customizableEdges3;
+            btnChooseImage.DisabledState.BorderColor = Color.DarkGray;
+            btnChooseImage.DisabledState.CustomBorderColor = Color.DarkGray;
+            btnChooseImage.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            btnChooseImage.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            btnChooseImage.FillColor = Color.FromArgb(104, 72, 245);
+            btnChooseImage.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            btnChooseImage.ForeColor = Color.White;
+            btnChooseImage.Location = new Point(124, 375);
+            btnChooseImage.Name = "btnChooseImage";
+            btnChooseImage.ShadowDecoration.CustomizableEdges = customizableEdges4;
+            btnChooseImage.Size = new Size(200, 50);
+            btnChooseImage.TabIndex = 3;
+            btnChooseImage.Text = "+ Choose Image";
+            btnChooseImage.Click += this.btnChooseImage_Click_1;
+            // 
+            // btnDetectChairs
+            // 
+            btnDetectChairs.BackColor = Color.Transparent;
+            btnDetectChairs.BorderRadius = 15;
+            btnDetectChairs.CustomizableEdges = customizableEdges1;
+            btnDetectChairs.DisabledState.BorderColor = Color.DarkGray;
+            btnDetectChairs.DisabledState.CustomBorderColor = Color.DarkGray;
+            btnDetectChairs.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            btnDetectChairs.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            btnDetectChairs.FillColor = Color.FromArgb(41, 32, 120);
+            btnDetectChairs.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            btnDetectChairs.ForeColor = Color.White;
+            btnDetectChairs.Location = new Point(340, 375);
+            btnDetectChairs.Name = "btnDetectChairs";
+            btnDetectChairs.ShadowDecoration.CustomizableEdges = customizableEdges2;
+            btnDetectChairs.Size = new Size(200, 50);
+            btnDetectChairs.TabIndex = 4;
+            btnDetectChairs.Text = "Detect Chairs";
+            // 
+            // btnBack
+            // 
+            btnBack.BackColor = Color.Transparent;
+            btnBack.BorderRadius = 15;
+            btnBack.CustomizableEdges = customizableEdges5;
+            btnBack.DisabledState.BorderColor = Color.DarkGray;
+            btnBack.DisabledState.CustomBorderColor = Color.DarkGray;
+            btnBack.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            btnBack.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            btnBack.FillColor = Color.FromArgb(222, 217, 255);
+            btnBack.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnBack.ForeColor = Color.FromArgb(41, 32, 120);
+            btnBack.Location = new Point(56, 28);
+            btnBack.Name = "btnBack";
+            btnBack.ShadowDecoration.CustomizableEdges = customizableEdges6;
+            btnBack.Size = new Size(117, 43);
+            btnBack.TabIndex = 5;
+            btnBack.Text = "← Back";
+            // 
+            // CountChairsControl
+            // 
+            AutoScaleDimensions = new SizeF(10F, 21F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(245, 243, 255);
+            Controls.Add(btnBack);
+            Controls.Add(pnlResults);
+            Controls.Add(pnlImageUpload);
+            Controls.Add(lblSubtitle);
+            Controls.Add(label1);
+            Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            ForeColor = Color.WhiteSmoke;
+            Margin = new Padding(4, 4, 4, 4);
+            Name = "CountChairsControl";
+            Size = new Size(1203, 750);
+            Load += CountChairsControl_Load;
+            pnlImageUpload.ResumeLayout(false);
+            pnlImageUpload.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)picUploadedImage).EndInit();
+            pnlResults.ResumeLayout(false);
+            pnlResults.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label label1;
+        private Label lblSubtitle;
+        private Panel pnlImageUpload;
+        private Label lblUpload;
+        private Button btnChooseImage;
+        private PictureBox picUploadedImage;
+        private Panel pnlResults;
+        private Label lblResultTitle;
+        private Label lblChairCount;
+        private Label lblCountDescription;
+        private Guna.UI2.WinForms.Guna2Button btnChooseImage;
+        private Guna.UI2.WinForms.Guna2Button btnDetectChairs;
+        private Guna.UI2.WinForms.Guna2Button btnBack;
+    }
+}

@@ -1,0 +1,136 @@
+﻿namespace ChairCounter.Forms
+{
+    partial class CountChairsControl
+    {
+        /// <summary> 
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary> 
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Component Designer generated code
+
+        /// <summary> 
+        /// Required method for Designer support - do not modify 
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            label1 = new Label();
+            label2 = new Label();
+            pnlUpload = new Panel();
+            lblUploadTitle = new Label();
+            picUploadedImage = new PictureBox();
+            btnChooseFile = new Button();
+            pnlUpload.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picUploadedImage).BeginInit();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 30F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(41, 36, 119);
+            label1.Location = new Point(19, 19);
+            label1.Name = "label1";
+            label1.Size = new Size(263, 54);
+            label1.TabIndex = 0;
+            label1.Text = "Count Chairs";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 12F);
+            label2.ForeColor = Color.FromArgb(119, 116, 181);
+            label2.Location = new Point(29, 73);
+            label2.Name = "label2";
+            label2.Size = new Size(451, 21);
+            label2.TabIndex = 1;
+            label2.Text = "Upload an image and let the system detect and count the chairs.";
+            // 
+            // pnlUpload
+            // 
+            pnlUpload.BackColor = Color.White;
+            pnlUpload.BorderStyle = BorderStyle.FixedSingle;
+            pnlUpload.Controls.Add(btnChooseFile);
+            pnlUpload.Controls.Add(picUploadedImage);
+            pnlUpload.Controls.Add(lblUploadTitle);
+            pnlUpload.Location = new Point(29, 111);
+            pnlUpload.Name = "pnlUpload";
+            pnlUpload.Size = new Size(650, 520);
+            pnlUpload.TabIndex = 2;
+            // 
+            // lblUploadTitle
+            // 
+            lblUploadTitle.AutoSize = true;
+            lblUploadTitle.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblUploadTitle.ForeColor = Color.FromArgb(104, 73, 236);
+            lblUploadTitle.Location = new Point(28, 8);
+            lblUploadTitle.Name = "lblUploadTitle";
+            lblUploadTitle.Size = new Size(175, 30);
+            lblUploadTitle.TabIndex = 0;
+            lblUploadTitle.Text = "Uploaded Image";
+            // 
+            // picUploadedImage
+            // 
+            picUploadedImage.BackColor = Color.FromArgb(240, 237, 255);
+            picUploadedImage.Location = new Point(28, 45);
+            picUploadedImage.Name = "picUploadedImage";
+            picUploadedImage.Size = new Size(590, 330);
+            picUploadedImage.SizeMode = PictureBoxSizeMode.Zoom;
+            picUploadedImage.TabIndex = 1;
+            picUploadedImage.TabStop = false;
+            // 
+            // btnChooseFile
+            // 
+            btnChooseFile.BackColor = Color.FromArgb(104, 73, 236);
+            btnChooseFile.Cursor = Cursors.Hand;
+            btnChooseFile.FlatStyle = FlatStyle.Flat;
+            btnChooseFile.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnChooseFile.ForeColor = Color.White;
+            btnChooseFile.Location = new Point(168, 392);
+            btnChooseFile.Name = "btnChooseFile";
+            btnChooseFile.Size = new Size(300, 65);
+            btnChooseFile.TabIndex = 2;
+            btnChooseFile.Text = "Choose File";
+            btnChooseFile.UseVisualStyleBackColor = false;
+            // 
+            // CountChairsControl
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(245, 243, 255);
+            Controls.Add(pnlUpload);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Name = "CountChairsControl";
+            Size = new Size(1200, 750);
+            pnlUpload.ResumeLayout(false);
+            pnlUpload.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)picUploadedImage).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label label1;
+        private Label label2;
+        private Panel pnlUpload;
+        private PictureBox picUploadedImage;
+        private Label lblUploadTitle;
+        private Button btnChooseFile;
+    }
+}
